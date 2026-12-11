@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AWAAZ</string>
+    <string name="tagline_safe_community">Safe Student Community</string>
+    <string name="welcome_fallback">Welcome to AWAAZ</string>
+    <string name="google_signin_missing_config">Google Sign-In requires a Google Cloud OAuth Web Client ID configured in GOOGLE_WEB_CLIENT_ID.</string>
+    <string name="notification_channel_reminders">Daily Check-In Reminders</string>
+    <string name="notification_channel_reminders_desc">Scheduled daily check-ins, study breaks, and campus reminders.</string>
+</resources>

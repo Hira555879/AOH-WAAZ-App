@@ -1,0 +1,6 @@
+{
+  "name": "AWAAZ",
+  "description": "Student community, peer support, customizable shop directory, study and family guidance, and daily reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
